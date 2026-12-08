@@ -1,3 +1,5 @@
+> **This repository has moved to [algorisys-oss/sql-katas](https://github.com/algorisys-oss/sql-katas).** This copy is archived and no longer updated.
+
 # SQL Katas
 
 An interactive SQL learning playground that teaches SQL as a language for reasoning about data — not just querying it.
